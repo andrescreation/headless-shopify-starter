@@ -141,8 +141,18 @@ export default function TermsPage() {
                   CONTACT
                 </h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  If you have any questions about these Terms of Service, please contact us through our 
-                  contact page. We will do our best to respond to your inquiry in a timely manner.
+                  If you have any questions about these Terms of Service, please contact us through our{' '}
+                  <a href="/contact" className="text-primary hover:underline">
+                    contact page
+                  </a>{' '}
+                  or email us directly at{' '}
+                  <a
+                    href="mailto:andrescreation1@gmail.com"
+                    className="text-primary hover:underline"
+                  >
+                    andrescreation1@gmail.com
+                  </a>
+                  . We will do our best to respond to your inquiry in a timely manner.
                 </p>
               </div>
             </div>

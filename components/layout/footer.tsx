@@ -54,10 +54,17 @@ export function Footer() {
 
         {/* Bottom Row */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
-          {/* Copyright */}
-          <p className="text-sm text-muted-foreground order-2 sm:order-1">
-            &copy; {new Date().getFullYear()} Dripnex
-          </p>
+          {/* Copyright & Creator Attribution */}
+          <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4 text-sm text-muted-foreground order-2 sm:order-1">
+            <p>&copy; {new Date().getFullYear()} Dripnex. Crafted by Andre.</p>
+            <span className="hidden sm:inline text-border">&bull;</span>
+            <a
+              href="mailto:andrescreation1@gmail.com"
+              className="text-primary hover:underline transition-colors"
+            >
+              andrescreation1@gmail.com
+            </a>
+          </div>
 
           {/* Social Links */}
           <div className="flex items-center gap-4 order-1 sm:order-2">

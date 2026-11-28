@@ -59,7 +59,7 @@ export default function AboutPage() {
                 <span className="text-primary">PASSION</span>
               </h1>
               <p className="text-lg text-muted-foreground mb-6 leading-relaxed">
-                We started with a simple belief: everyone deserves access to premium quality products that elevate their everyday experience. What began as a small passion project has grown into a brand trusted by thousands worldwide.
+                Founded by Andre, we started with a simple belief: everyone deserves access to premium quality products that elevate their everyday experience. What began as a small passion project has grown into a brand trusted by thousands worldwide.
               </p>
               <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
                 Every product in our collection is carefully curated to meet our exacting standards for quality, design, and sustainability. We partner with skilled craftspeople and ethical manufacturers who share our vision.
