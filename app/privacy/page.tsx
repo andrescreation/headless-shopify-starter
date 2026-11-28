@@ -117,8 +117,18 @@ export default function PrivacyPage() {
                   CONTACT US
                 </h2>
                 <p className="text-muted-foreground leading-relaxed">
-                  If you have any questions about this Privacy Policy, please contact us through our 
-                  contact page or email us directly. We are committed to resolving any concerns you may have.
+                  If you have any questions about this Privacy Policy, please contact us through our{' '}
+                  <a href="/contact" className="text-primary hover:underline">
+                    contact page
+                  </a>{' '}
+                  or email us directly at{' '}
+                  <a
+                    href="mailto:andrescreation1@gmail.com"
+                    className="text-primary hover:underline"
+                  >
+                    andrescreation1@gmail.com
+                  </a>
+                  . We are committed to resolving any concerns you may have.
                 </p>
               </div>
             </div>

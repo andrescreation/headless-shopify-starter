@@ -54,22 +54,25 @@ export default async function ProductPage({ params }: ProductPageProps) {
       </section>
 
       {/* Product Description */}
-      {product.descriptionHtml && (
+      {(product.description || product.descriptionHtml) && (
         <section className="py-12 lg:py-16 border-t border-border">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="font-heading text-2xl tracking-wider text-foreground mb-6">
               DETAILS
             </h2>
-            <div
-              className="prose prose-invert max-w-3xl text-muted-foreground"
-              dangerouslySetInnerHTML={{
-                __html: product.descriptionHtml
-                  .replace(/<script[\s\S]*?>[\s\S]*?<\/script>/gi, '')
-                  .replace(/<style[\s\S]*?>[\s\S]*?<\/style>/gi, '')
-                  .replace(/\son\w+\s*=\s*(['"])[\s\S]*?\1/gi, '')
-                  .replace(/javascript:/gi, ''),
-              }}
-            />
+            <div className="prose prose-invert max-w-3xl text-muted-foreground space-y-4">
+              {(
+                product.description ||
+                product.descriptionHtml.replace(/<[^>]*>/g, ' ')
+              )
+                .split(/\n+/)
+                .filter(Boolean)
+                .map((paragraph, idx) => (
+                  <p key={idx} className="leading-relaxed">
+                    {paragraph.trim()}
+                  </p>
+                ))}
+            </div>
           </div>
         </section>
       )}
