@@ -9,7 +9,8 @@ const contactInfo = [
   {
     icon: Mail,
     title: 'Email',
-    content: 'hello@dripnex.com',
+    content: 'andrescreation1@gmail.com',
+    href: 'mailto:andrescreation1@gmail.com',
     description: 'Send us an email anytime',
   },
   {
@@ -243,7 +244,16 @@ export default function ContactPage() {
                     <h3 className="font-medium text-foreground mb-1">
                       {info.title}
                     </h3>
-                    <p className="text-primary font-medium mb-1">{info.content}</p>
+                    {info.href ? (
+                      <a
+                        href={info.href}
+                        className="text-primary font-medium mb-1 block hover:underline"
+                      >
+                        {info.content}
+                      </a>
+                    ) : (
+                      <p className="text-primary font-medium mb-1">{info.content}</p>
+                    )}
                     <p className="text-sm text-muted-foreground">
                       {info.description}
                     </p>

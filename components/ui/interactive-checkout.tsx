@@ -25,6 +25,8 @@ interface InteractiveCheckoutProps {
     products?: Product[];
 }
 
+const defaultProducts: Product[] = [];
+
 function InteractiveCheckout({
     products = defaultProducts,
 }: InteractiveCheckoutProps) {
@@ -280,4 +282,5 @@ function InteractiveCheckout({
     );
 }
 
-export { InteractiveCheckout, Product }
+export { InteractiveCheckout };
+export type { Product };
